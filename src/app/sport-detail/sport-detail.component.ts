@@ -1,10 +1,12 @@
-import { Component, OnInit,Input } from '@angular/core';
+import { Component, OnInit,Input, ChangeDetectionStrategy } from '@angular/core';
 import { Sport } from "../sport";
 import { ActivatedRoute } from '@angular/router';
 import { Location } from '@angular/common';
 import { SportService } from "../sport.service";
 
 @Component({
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-sport-detail',
   templateUrl: './sport-detail.component.html',
   styleUrls: ['./sport-detail.component.css']

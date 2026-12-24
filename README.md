@@ -1,6 +1,6 @@
 # TourOfSports
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.1.1.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.1.1 and has since been upgraded to Angular 22. It needs Node.js 22.22.3+ or 24.15+.
 
 ## Development server
 

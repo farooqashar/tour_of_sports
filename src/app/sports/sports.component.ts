@@ -1,9 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Sport } from '../sport';
 import { SportService } from "../sport.service";
 import { MessageService } from '../message.service';
 
 @Component({
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-sports',
   templateUrl: './sports.component.html',
   styleUrls: ['./sports.component.css']

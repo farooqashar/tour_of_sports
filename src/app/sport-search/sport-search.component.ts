@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Observable, Subject } from 'rxjs';
 
 import {
@@ -9,6 +9,8 @@ import { Sport } from '../sport';
 import { SportService } from '../sport.service';
 
 @Component({
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   selector: 'app-sport-search',
   templateUrl: './sport-search.component.html',
   styleUrls: [ './sport-search.component.css' ]
